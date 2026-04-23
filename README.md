@@ -65,3 +65,6 @@ The app auto-seeds realistic generic data on first run:
 ## 🎯 Resume Description
 
 > Built an inventory management and supply chain dashboard for a manufacturing use-case using Python, Streamlit, SQLite, and Plotly. Implemented real-time stock tracking, automated low-inventory alerts, reorder prediction, and purchase order management. Designed 7 interactive modules including analytics dashboards with category-wise stock analysis, movement trend charts, and inventory value treemaps.
+
+
+Deployed : -

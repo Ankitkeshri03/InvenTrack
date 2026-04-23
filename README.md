@@ -62,9 +62,6 @@ The app auto-seeds realistic generic data on first run:
 4. **Purchase Orders** — Update order status to "Delivered" and stock updates automatically
 5. **Analytics** — Analyse trends, top-moving products, and inventory value
 
-## 🎯 Resume Description
-
-> Built an inventory management and supply chain dashboard for a manufacturing use-case using Python, Streamlit, SQLite, and Plotly. Implemented real-time stock tracking, automated low-inventory alerts, reorder prediction, and purchase order management. Designed 7 interactive modules including analytics dashboards with category-wise stock analysis, movement trend charts, and inventory value treemaps.
 
 
 Deployed : -
